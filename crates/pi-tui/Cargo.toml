@@ -1,0 +1,12 @@
+[package]
+name = "pi-tui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+pi-core = { workspace = true }
+pi-agent = { workspace = true }
+crossterm = { workspace = true }
+ratatui = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
